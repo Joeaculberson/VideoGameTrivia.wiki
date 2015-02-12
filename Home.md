@@ -4,3 +4,6 @@ Welcome to the VideoGameTrivia wiki!
 
 [Heroku Page]
 (http://video-game-trivia.herokuapp.com)
+
+[Milestone 1 Report]
+(https://docs.google.com/a/westga.edu/document/d/1qwehI7ZL6rkn_GEN9ZTPncSAaNOTGC-fNtIkdjfUKo8/edit?usp=sharing)
