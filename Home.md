@@ -7,3 +7,6 @@ Welcome to the VideoGameTrivia wiki!
 
 [Milestone 1 Report]
 (https://docs.google.com/a/westga.edu/document/d/1qwehI7ZL6rkn_GEN9ZTPncSAaNOTGC-fNtIkdjfUKo8/edit?usp=sharing)
+
+[Milestone 2 Report]
+(https://docs.google.com/document/d/1tLZkKP8QAjPhuyYvMJJLxxOSniuB5BRwT-jYScMILAY/edit?usp=sharing)
