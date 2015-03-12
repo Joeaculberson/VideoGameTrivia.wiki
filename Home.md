@@ -10,3 +10,6 @@ Welcome to the VideoGameTrivia wiki!
 
 [Milestone 2 Report]
 (https://docs.google.com/document/d/1tLZkKP8QAjPhuyYvMJJLxxOSniuB5BRwT-jYScMILAY/edit?usp=sharing)
+
+[Milestone 3 Report]
+(https://docs.google.com/document/d/1IVdb0i2mr_GU1PKUUaej8aMQd147_e9e7bnj_aelRFU/edit?usp=sharing)
