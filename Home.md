@@ -13,3 +13,6 @@ Welcome to the VideoGameTrivia wiki!
 
 [Milestone 3 Report]
 (https://docs.google.com/document/d/1IVdb0i2mr_GU1PKUUaej8aMQd147_e9e7bnj_aelRFU/edit?usp=sharing)
+
+[Milestone 4 Report]
+(https://docs.google.com/document/d/1IPWuvn4AZatyml2gwTDRf903jlrnwY_5Y-ChQemE0Us/edit?usp=sharing)
