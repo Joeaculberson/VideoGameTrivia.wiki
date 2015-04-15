@@ -16,3 +16,6 @@ Welcome to the VideoGameTrivia wiki!
 
 [Milestone 4 Report]
 (https://docs.google.com/document/d/1IPWuvn4AZatyml2gwTDRf903jlrnwY_5Y-ChQemE0Us/edit?usp=sharing)
+
+[Final Report]
+(https://docs.google.com/document/d/121Q20MKLP2493Rf5_NuvMPZs0wV0qm3Q3C9lgZeR7eM/edit?usp=sharing)
